@@ -1,0 +1,4 @@
+interface:
+  display_name: "JojoCode Image Generator"
+  short_description: "Generate images through the configured JojoCode API"
+  default_prompt: "Use $jojocode-imagegen to generate an oil-painted kitten."

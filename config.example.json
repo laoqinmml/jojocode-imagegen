@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to config.json and add provider credentials locally. Never commit config.json.",
+  "default_provider": "jojocode",
+  "providers": {
+    "jojocode": {
+      "base_url": "https://jojocode.com/v1",
+      "api_key": "YOUR_JOJOCODE_API_KEY",
+      "model": "gpt-image-2"
+    },
+    "zenmux": {
+      "base_url": "https://zenmux.ai/api/v1",
+      "api_key": "YOUR_ZENMUX_API_KEY",
+      "model": "openai/gpt-image-2.5-flare"
+    }
+  }
+}
